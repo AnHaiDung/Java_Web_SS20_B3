@@ -1,0 +1,53 @@
+@baseUrl = http://localhost:8080
+
+### Tao user moi (co the bi trung username neu da chay truoc do)
+POST {{baseUrl}}/api/inventory/auth/register
+Content-Type: application/json
+
+{
+  "username": "student01",
+  "password": "123456",
+  "email": "student01@example.com"
+}
+
+### Dang nhap bang user mau da seed san: newbie / 123456
+POST {{baseUrl}}/api/inventory/auth/login
+Content-Type: application/json
+
+{
+  "username": "newbie",
+  "password": "123456"
+}
+
+> {%
+    client.global.set("accessToken", response.body.accessToken);
+    client.global.set("refreshToken", response.body.refreshToken);
+%}
+
+### Goi API thong ke lich su mua hang
+### Ket qua mau mong doi:
+### total_spent = 4950000.0
+### purchased_items gom: Keyboard, Mouse, Monitor
+GET {{baseUrl}}/api/inventory/orders/my-summary
+Authorization: Bearer {{accessToken}}
+
+### Lam moi access token bang refresh token
+POST {{baseUrl}}/api/inventory/auth/refresh
+Content-Type: application/json
+
+{
+  "refreshToken": "{{refreshToken}}"
+}
+
+> {%
+    client.global.set("accessToken", response.body.accessToken);
+%}
+
+### Dang xuat: revoke tat ca token active cua user hien tai
+POST {{baseUrl}}/api/inventory/auth/logout
+Authorization: Bearer {{accessToken}}
+
+### Goi lai my-summary bang access token da bi revoke
+### Mong doi: 401 Unauthorized
+GET {{baseUrl}}/api/inventory/orders/my-summary
+Authorization: Bearer {{accessToken}}

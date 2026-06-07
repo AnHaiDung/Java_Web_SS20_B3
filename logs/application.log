@@ -1,0 +1,151 @@
+2026-06-07T16:15:56.478+07:00  INFO 35344 --- [SS20_B3] [Test worker] c.demo.ss20_b3.Ss20B3ApplicationTests    : Starting Ss20B3ApplicationTests using Java 17.0.12 with PID 35344 (started by Admin in C:\java_service\SS20_B3)
+2026-06-07T16:15:56.483+07:00  INFO 35344 --- [SS20_B3] [Test worker] c.demo.ss20_b3.Ss20B3ApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2026-06-07T16:15:58.943+07:00  INFO 35344 --- [SS20_B3] [Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-07T16:15:59.011+07:00  INFO 35344 --- [SS20_B3] [Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 30 ms. Found 0 JPA repository interfaces.
+2026-06-07T16:16:00.835+07:00  INFO 35344 --- [SS20_B3] [Test worker] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-07T16:16:01.037+07:00  INFO 35344 --- [SS20_B3] [Test worker] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-06-07T16:16:02.971+07:00  INFO 35344 --- [SS20_B3] [Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-07T16:16:03.091+07:00  INFO 35344 --- [SS20_B3] [Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-07T16:16:04.356+07:00  INFO 35344 --- [SS20_B3] [Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7cdb05aa
+2026-06-07T16:16:04.384+07:00  INFO 35344 --- [SS20_B3] [Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-07T16:16:04.625+07:00  WARN 35344 --- [SS20_B3] [Test worker] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-07T16:16:04.778+07:00  INFO 35344 --- [SS20_B3] [Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ss20_b2?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: ss20_b2/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-07T16:16:06.808+07:00  INFO 35344 --- [SS20_B3] [Test worker] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-07T16:16:06.862+07:00  INFO 35344 --- [SS20_B3] [Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T16:16:08.183+07:00  WARN 35344 --- [SS20_B3] [Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-07T16:16:11.488+07:00  WARN 35344 --- [SS20_B3] [Test worker] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: bb962146-06b5-4db8-9774-fca5c7314b8d
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-07T16:16:12.614+07:00  INFO 35344 --- [SS20_B3] [Test worker] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-06-07T16:16:15.396+07:00  INFO 35344 --- [SS20_B3] [Test worker] c.demo.ss20_b3.Ss20B3ApplicationTests    : Started Ss20B3ApplicationTests in 19.43 seconds (process running for 21.993)
+2026-06-07T16:16:16.893+07:00  INFO 35344 --- [SS20_B3] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T16:16:16.904+07:00  INFO 35344 --- [SS20_B3] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-07T16:16:16.970+07:00  INFO 35344 --- [SS20_B3] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-07T16:21:04.030+07:00  INFO 7480 --- [SS20_B3] [Test worker] c.demo.ss20_b3.Ss20B3ApplicationTests    : Starting Ss20B3ApplicationTests using Java 17.0.12 with PID 7480 (started by Admin in C:\java_service\SS20_B3)
+2026-06-07T16:21:04.035+07:00  INFO 7480 --- [SS20_B3] [Test worker] c.demo.ss20_b3.Ss20B3ApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2026-06-07T16:21:05.600+07:00  INFO 7480 --- [SS20_B3] [Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-07T16:21:05.876+07:00  INFO 7480 --- [SS20_B3] [Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 244 ms. Found 5 JPA repository interfaces.
+2026-06-07T16:21:08.133+07:00  INFO 7480 --- [SS20_B3] [Test worker] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-07T16:21:08.429+07:00  INFO 7480 --- [SS20_B3] [Test worker] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-06-07T16:21:10.245+07:00  INFO 7480 --- [SS20_B3] [Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-07T16:21:10.326+07:00  INFO 7480 --- [SS20_B3] [Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-07T16:21:11.207+07:00  INFO 7480 --- [SS20_B3] [Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3c1df0e9
+2026-06-07T16:21:11.211+07:00  INFO 7480 --- [SS20_B3] [Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-07T16:21:11.353+07:00  WARN 7480 --- [SS20_B3] [Test worker] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-07T16:21:11.421+07:00  INFO 7480 --- [SS20_B3] [Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ss20_b3?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: ss20_b3/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-07T16:21:14.994+07:00  INFO 7480 --- [SS20_B3] [Test worker] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-07T16:21:16.013+07:00  INFO 7480 --- [SS20_B3] [Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T16:21:16.253+07:00  INFO 7480 --- [SS20_B3] [Test worker] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-07T16:21:16.948+07:00  INFO 7480 --- [SS20_B3] [Test worker] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-06-07T16:21:16.949+07:00  WARN 7480 --- [SS20_B3] [Test worker] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-06-07T16:21:17.189+07:00  WARN 7480 --- [SS20_B3] [Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-07T16:21:20.228+07:00  INFO 7480 --- [SS20_B3] [Test worker] c.demo.ss20_b3.Ss20B3ApplicationTests    : Started Ss20B3ApplicationTests in 16.592 seconds (process running for 18.534)
+2026-06-07T16:21:23.018+07:00  INFO 7480 --- [SS20_B3] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T16:21:23.036+07:00  INFO 7480 --- [SS20_B3] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-07T16:21:23.064+07:00  INFO 7480 --- [SS20_B3] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-07T16:24:35.784+07:00  INFO 9432 --- [SS20_B3] [Test worker] c.demo.ss20_b3.Ss20B3ApplicationTests    : Starting Ss20B3ApplicationTests using Java 17.0.12 with PID 9432 (started by Admin in C:\java_service\SS20_B3)
+2026-06-07T16:24:35.785+07:00  INFO 9432 --- [SS20_B3] [Test worker] c.demo.ss20_b3.Ss20B3ApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2026-06-07T16:24:37.281+07:00  INFO 9432 --- [SS20_B3] [Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-07T16:24:37.554+07:00  INFO 9432 --- [SS20_B3] [Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 210 ms. Found 5 JPA repository interfaces.
+2026-06-07T16:24:39.528+07:00  INFO 9432 --- [SS20_B3] [Test worker] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-07T16:24:39.795+07:00  INFO 9432 --- [SS20_B3] [Test worker] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-06-07T16:24:41.368+07:00  INFO 9432 --- [SS20_B3] [Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-07T16:24:41.453+07:00  INFO 9432 --- [SS20_B3] [Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-07T16:24:42.200+07:00  INFO 9432 --- [SS20_B3] [Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4a8bf1dc
+2026-06-07T16:24:42.207+07:00  INFO 9432 --- [SS20_B3] [Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-07T16:24:42.348+07:00  WARN 9432 --- [SS20_B3] [Test worker] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-07T16:24:42.402+07:00  INFO 9432 --- [SS20_B3] [Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ss20_b3?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: ss20_b3/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-07T16:24:46.090+07:00  INFO 9432 --- [SS20_B3] [Test worker] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-07T16:24:46.273+07:00  INFO 9432 --- [SS20_B3] [Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T16:24:46.567+07:00  INFO 9432 --- [SS20_B3] [Test worker] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-07T16:24:47.273+07:00  INFO 9432 --- [SS20_B3] [Test worker] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-06-07T16:24:47.274+07:00  WARN 9432 --- [SS20_B3] [Test worker] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-06-07T16:24:47.507+07:00  WARN 9432 --- [SS20_B3] [Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-07T16:24:49.946+07:00  INFO 9432 --- [SS20_B3] [Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-06-07T16:24:49.946+07:00  INFO 9432 --- [SS20_B3] [Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-06-07T16:24:49.954+07:00  INFO 9432 --- [SS20_B3] [Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 6 ms
+2026-06-07T16:24:50.118+07:00  INFO 9432 --- [SS20_B3] [Test worker] c.demo.ss20_b3.Ss20B3ApplicationTests    : Started Ss20B3ApplicationTests in 14.719 seconds (process running for 16.586)
+2026-06-07T16:24:52.666+07:00  INFO 9432 --- [SS20_B3] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T16:24:52.685+07:00  INFO 9432 --- [SS20_B3] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-07T16:24:52.709+07:00  INFO 9432 --- [SS20_B3] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-07T16:33:16.754+07:00  INFO 27260 --- [SS20_B3] [restartedMain] com.demo.ss20_b3.Ss20B3Application       : Starting Ss20B3Application using Java 17.0.12 with PID 27260 (C:\java_service\SS20_B3\build\classes\java\main started by Admin in C:\java_service\SS20_B3)
+2026-06-07T16:33:16.757+07:00  INFO 27260 --- [SS20_B3] [restartedMain] com.demo.ss20_b3.Ss20B3Application       : No active profile set, falling back to 1 default profile: "default"
+2026-06-07T16:33:16.801+07:00  INFO 27260 --- [SS20_B3] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-07T16:33:16.801+07:00  INFO 27260 --- [SS20_B3] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-07T16:33:17.551+07:00  INFO 27260 --- [SS20_B3] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-07T16:33:17.666+07:00  INFO 27260 --- [SS20_B3] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 95 ms. Found 5 JPA repository interfaces.
+2026-06-07T16:33:18.221+07:00  INFO 27260 --- [SS20_B3] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-07T16:33:18.236+07:00  INFO 27260 --- [SS20_B3] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-07T16:33:18.236+07:00  INFO 27260 --- [SS20_B3] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-07T16:33:18.281+07:00  INFO 27260 --- [SS20_B3] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1479 ms
+2026-06-07T16:33:18.418+07:00  INFO 27260 --- [SS20_B3] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-07T16:33:18.491+07:00  INFO 27260 --- [SS20_B3] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-06-07T16:33:19.390+07:00  INFO 27260 --- [SS20_B3] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-07T16:33:19.459+07:00  INFO 27260 --- [SS20_B3] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-07T16:33:20.005+07:00  INFO 27260 --- [SS20_B3] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@742a0e79
+2026-06-07T16:33:20.009+07:00  INFO 27260 --- [SS20_B3] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-07T16:33:20.113+07:00  WARN 27260 --- [SS20_B3] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-07T16:33:20.146+07:00  INFO 27260 --- [SS20_B3] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ss20_b3?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: ss20_b3/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-07T16:33:21.783+07:00  INFO 27260 --- [SS20_B3] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-07T16:33:21.969+07:00  INFO 27260 --- [SS20_B3] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T16:33:22.091+07:00  INFO 27260 --- [SS20_B3] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-07T16:33:22.433+07:00  INFO 27260 --- [SS20_B3] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-06-07T16:33:22.433+07:00  WARN 27260 --- [SS20_B3] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-06-07T16:33:22.495+07:00  WARN 27260 --- [SS20_B3] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-07T16:33:23.500+07:00  INFO 27260 --- [SS20_B3] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-07T16:33:23.513+07:00  INFO 27260 --- [SS20_B3] [restartedMain] com.demo.ss20_b3.Ss20B3Application       : Started Ss20B3Application in 7.459 seconds (process running for 8.359)
+2026-06-07T16:33:36.387+07:00  INFO 27260 --- [SS20_B3] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-07T16:33:36.387+07:00  INFO 27260 --- [SS20_B3] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-07T16:33:36.390+07:00  INFO 27260 --- [SS20_B3] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-06-07T16:37:41.035+07:00  INFO 27260 --- [SS20_B3] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-07T16:37:41.069+07:00  INFO 27260 --- [SS20_B3] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-07T16:37:41.073+07:00  INFO 27260 --- [SS20_B3] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T16:37:41.077+07:00  INFO 27260 --- [SS20_B3] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-07T16:37:41.083+07:00  INFO 27260 --- [SS20_B3] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
